@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.Runtime.InteropServices;
 
 namespace HafzalBZ;
 
@@ -9,7 +10,26 @@ public static class PdfPasswordRemover
         if (password.IndexOfAny(['\r', '\n', '\0']) >= 0)
             throw new ArgumentException("Invalid password format", nameof(password));
 
-        var options = new ProcessStartInfo("qpdf") {
+        if (!OperatingSystem.IsLinux() || RuntimeInformation.ProcessArchitecture != Architecture.Arm64)
+            throw new PlatformNotSupportedException("Bundled qpdf requires Linux ARM64");
+
+        var directory = Directory.CreateTempSubdirectory("pdf-remover-");
+        try {
+            var executable = Path.Combine(directory.FullName, "qpdf");
+            using var engine = typeof(PdfPasswordRemover).Assembly.GetManifestResourceStream("PdfPasswordRemover.qpdf")
+                ?? throw new IOException("Bundled qpdf asset is unavailable");
+            await using (var destination = File.Create(executable))
+                await engine.CopyToAsync(destination);
+            File.SetUnixFileMode(executable, UnixFileMode.UserRead | UnixFileMode.UserWrite | UnixFileMode.UserExecute);
+            return await RunEngineAsync(executable, file, password);
+        } finally {
+            directory.Delete(recursive: true);
+        }
+    }
+
+    private static async Task<byte[]> RunEngineAsync(string executable, string file, string password)
+    {
+        var options = new ProcessStartInfo(executable) {
             UseShellExecute = false, RedirectStandardInput = true,
             RedirectStandardOutput = true, RedirectStandardError = true
         };

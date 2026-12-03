@@ -1,0 +1,6 @@
+QPDF 12.4.2, statically linked Linux ARM64 executable.
+SHA-256: 47f3d91116a908b41a1e9410686f6e8e9c9ea8e86805f41e334245281bc8daeb
+Source: https://github.com/qpdf/qpdf/releases/tag/v12.4.2
+Rebuild with the pinned source hash in Dockerfile.qpdf.
+The build uses Alpine 3.23 with musl, GCC runtime libraries, zlib, and libjpeg-turbo.
+QPDF license: see QPDF-LICENSE.txt.
