@@ -1,6 +1,17 @@
 QPDF 12.4.2, statically linked Linux ARM64 executable.
 SHA-256: 47f3d91116a908b41a1e9410686f6e8e9c9ea8e86805f41e334245281bc8daeb
+The statically linked Linux x86-64 executable is qpdf-x86_64.
+SHA-256 (x86-64): c78e2904a635a6930b645eb3ba565927a441f38d40521b77e3fee69622d7542e
 Source: https://github.com/qpdf/qpdf/releases/tag/v12.4.2
 Rebuild with the pinned source hash in Dockerfile.qpdf.
 The build uses Alpine 3.23 with musl, GCC runtime libraries, zlib, and libjpeg-turbo.
 QPDF license: see QPDF-LICENSE.txt.
+
+The macOS binaries come from the official QPDF 12.4.2 release archives.
+SHA-256 (qpdf-12.4.2-bin-macos-arm64.zip): 62e46987a30ea167cbc530ccb22690aec3d8c812ed09979a941bcee92e504b79
+SHA-256 (qpdf-12.4.2-bin-macos-x86_64.zip): dd3b01f4414d198529bb0f13bba59c2f016a328bb3506695087a96fb80fc1481
+Keep bin/qpdf and lib/libqpdf.30.dylib in their original relative layout.
+
+The Windows x86-64 bundle uses qpdf.exe and its adjacent DLLs from the
+official QPDF 12.4.2 MinGW archive.
+SHA-256 (qpdf-12.4.2-mingw64.zip): 773d2fa0c7d161e2271430734338e560a07b25d0edf11ceee8e53de435012766
