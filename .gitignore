@@ -1,0 +1,9 @@
+.build/
+target/
+.gradle/
+.dart_tool/
+build/
+**/obj/
+**/bin/Debug/
+*.gem
+*.pdf
