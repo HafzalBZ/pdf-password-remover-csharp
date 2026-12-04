@@ -40,3 +40,20 @@ For x86-64, export with `--platform linux/amd64` into a separate directory
 and copy its `qpdf` executable into the engine directory as `qpdf-x86_64`.
 
 [Browser edition](https://hafzalbz.github.io/pdf-password-remover/)
+
+## PDF Password Remover in other languages
+
+| Language | Source | Package |
+| --- | --- | --- |
+| JavaScript (browser) | [GitHub](https://github.com/HafzalBZ/pdf-password-remover) | [npm](https://www.npmjs.com/package/pdf-password-remover) |
+| Node.js | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-node) | Pending |
+| Python | Pending | Pending |
+| Rust | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-rust) | Pending |
+| Go | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-go) | [pkg.go.dev](https://pkg.go.dev/github.com/HafzalBZ/pdf-password-remover-go@v0.1.0) |
+| C# | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-csharp) | Pending |
+| Java | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-java) | Pending |
+| Swift | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-swift) | [Swift Package Manager (v0.1.0)](https://github.com/HafzalBZ/pdf-password-remover-swift/tree/v0.1.0) |
+| Kotlin | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-kotlin) | Pending |
+| PHP | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-php) | [Packagist](https://packagist.org/packages/hafzalbz/pdf-password-remover) |
+| Ruby | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-ruby) | Pending |
+| Dart | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-dart) | Pending |
