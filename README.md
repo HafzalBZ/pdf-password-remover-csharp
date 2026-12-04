@@ -52,7 +52,7 @@ and copy its `qpdf` executable into the engine directory as `qpdf-x86_64`.
 | Go | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-go) | [pkg.go.dev](https://pkg.go.dev/github.com/HafzalBZ/pdf-password-remover-go) |
 | C# | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-csharp) | [NuGet](https://www.nuget.org/packages/HafzalBZ.PdfPasswordRemover) |
 | Java | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-java) | Maven Central publication pending |
-| Swift | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-swift) | [Swift Package Manager (v0.1.0)](https://github.com/HafzalBZ/pdf-password-remover-swift/tree/v0.1.0) |
+| Swift | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-swift) | [Swift Package Manager releases](https://github.com/HafzalBZ/pdf-password-remover-swift/tags) |
 | Kotlin | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-kotlin) | Maven Central publication pending |
 | PHP | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-php) | [Packagist](https://packagist.org/packages/hafzalbz/pdf-password-remover) |
 | Ruby | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-ruby) | [RubyGems](https://rubygems.org/gems/pdf-password-remover) |
