@@ -47,7 +47,7 @@ and copy its `qpdf` executable into the engine directory as `qpdf-x86_64`.
 | --- | --- | --- |
 | JavaScript (browser) | [GitHub](https://github.com/HafzalBZ/pdf-password-remover) | [npm](https://www.npmjs.com/package/pdf-password-remover) |
 | Node.js | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-node) | [npm](https://www.npmjs.com/package/pdf-password-remover-node) |
-| Python | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-python) | Pending |
+| Python | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-python) | [PyPI](https://pypi.org/project/hafzalbz-pdf-password-remover/) |
 | Rust | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-rust) | Pending |
 | Go | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-go) | [pkg.go.dev](https://pkg.go.dev/github.com/HafzalBZ/pdf-password-remover-go@v0.1.0) |
 | C# | [GitHub](https://github.com/HafzalBZ/pdf-password-remover-csharp) | [NuGet](https://www.nuget.org/packages/HafzalBZ.PdfPasswordRemover/0.1.0) |
